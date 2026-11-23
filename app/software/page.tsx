@@ -77,11 +77,6 @@ export default function SoftwarePage() {
                 {t("software.draw_desc")}
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
-                <Link href="/software/mysdraw">
-                  <Button size="lg" className="text-base sm:text-lg px-6 bg-blue-600 hover:bg-blue-700 text-white shadow-lg">
-                    Conocer MYSDRAW Online
-                  </Button>
-                </Link>
                 <Link href="https://www.mysdraw.es/" target="_blank" rel="noopener noreferrer">
                   <Button size="lg" variant="secondary" className="text-base sm:text-lg px-6">
                     {t("software.draw_btn")}

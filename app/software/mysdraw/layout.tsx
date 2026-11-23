@@ -1,7 +1,12 @@
 import type { Metadata } from "next"
 import type React from "react"
+import { notFound } from "next/navigation"
 
 export const metadata: Metadata = {
+  robots: {
+    index: false,
+    follow: false,
+  },
   metadataBase: new URL("https://www.mysair.es"),
   title: "MYSDRAW Online | Software Gratuito de Diseño HVAC, Suelo Radiante y VMC - MYSAir",
   description:
@@ -53,5 +58,6 @@ export default function MysDrawLayout({
 }: {
   children: React.ReactNode
 }) {
+  notFound()
   return <>{children}</>
 }
