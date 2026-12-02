@@ -20,6 +20,15 @@ export function Footer() {
             <p className="text-gray-400 text-sm text-pretty">
               {t("footer.description")}
             </p>
+            <div className="pt-3">
+              <Image
+                src="/images/logo-agfri.png"
+                alt="AGFRI Logo"
+                width={110}
+                height={32}
+                className="h-7 w-auto object-contain"
+              />
+            </div>
             <div className="flex space-x-4 mt-6">
               <a
                 href="https://www.linkedin.com/company/mysair"
@@ -107,6 +116,15 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
+            <div className="pt-5">
+              <Image
+                src="/images/logo-mys.png"
+                alt="MYS - Materiales y Soportes Ind. del Levante S.L.U."
+                width={110}
+                height={56}
+                className="h-11 w-auto object-contain"
+              />
+            </div>
           </div>
 
           {/* Contact */}
